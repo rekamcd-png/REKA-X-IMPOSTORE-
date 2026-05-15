@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IMPOSTRORE</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- ICON -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Orbitron',sans-serif;
+    }
+
+    body{
+      background:linear-gradient(180deg,#050816,#0d132b,#050816);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      color:white;
+    }
+
+    .bg{
+      position:absolute;
+      width:100%;
+      height:100%;
+      background:
+      radial-gradient(circle at top left,#00f7ff22,transparent 25%),
+      radial-gradient(circle at bottom right,#ff00ff22,transparent 25%);
+      animation:bgMove 8s infinite alternate;
+    }
+
+    @keyframes bgMove{
+      from{transform:scale(1);}
+      to{transform:scale(1.1);}
+    }
+
+    .card{
+      position:relative;
+      width:90%;
+      max-width:390px;
+      background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(12px);
+      border:1px solid rgba(255,255,255,0.1);
+      border-radius:25px;
+      padding:30px 25px;
+      text-align:center;
+      box-shadow:0 0 30px #00f7ff33;
+      z-index:1;
+    }
+
+    /* LOGO */
+    .logo{
+      font-size:55px;
+      color:#00f7ff;
+      text-shadow:
+      0 0 10px #00f7ff,
+      0 0 25px #00f7ff;
+      margin-bottom:15px;
+      animation:pulse 2s infinite;
+    }
+
+    @keyframes pulse{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.08);}
+      100%{transform:scale(1);}
+    }
+
+    .profile{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      border:3px solid #00f7ff;
+      object-fit:cover;
+      box-shadow:0 0 25px #00f7ff;
+    }
+
+    h1{
+      margin-top:15px;
+      font-size:28px;
+      color:#00f7ff;
+      text-shadow:0 0 10px #00f7ff;
+    }
+
+    p{
+      margin-top:8px;
+      font-size:13px;
+      color:#cfcfcf;
+    }
+
+    .links{
+      margin-top:30px;
+      display:flex;
+      flex-direction:column;
+      gap:15px;
+    }
+
+    .btn{
+      text-decoration:none;
+      color:white;
+      padding:15px;
+      border-radius:15px;
+      background:rgba(255,255,255,0.07);
+      border:1px solid rgba(255,255,255,0.1);
+      transition:0.3s;
+      font-size:14px;
+      box-shadow:0 0 15px transparent;
+
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:#00f7ff;
+      color:black;
+      box-shadow:0 0 20px #00f7ff;
+    }
+
+    .footer{
+      margin-top:25px;
+      font-size:11px;
+      color:#888;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+
+  <!-- LOGO -->
+  <div class="logo">
+    <i class="fa-solid fa-gamepad"></i>
+  </div>
+
+  <!-- FOTO PROFILE -->
+  <img class="profile"
+  src="https://i.imgur.com/2DhmtJ4.jpeg">
+
+  <h1>REKA X IMPOSTRORE</h1>
+
+  <p>Gaming • Store • Community</p>
+
+  <div class="links">
+
+    <!-- WA 1 -->
+    <a class="btn"
+    href="https://wa.me/6285122759582">
+    <i class="fa-brands fa-whatsapp"></i>
+    WhatsApp Admin 1
+    </a>
+
+    <!-- WA 2 -->
+    <a class="btn"
+    href="https://wa.me/6285877316511">
+    <i class="fa-brands fa-whatsapp"></i>
+    WhatsApp Admin 2
+    </a>
+
+    <!-- Grup WA -->
+    <a class="btn"
+    href="https://chat.whatsapp.com/Hd2Gg5546i3GbZnjw3FRAD?mlu=2&s=cl&p=a">
+    <i class="fa-solid fa-users"></i>
+    Join Grup WhatsApp
+    </a>
+
+    <!-- Saluran -->
+    <a class="btn"
+    href="https://whatsapp.com/channel/0029Vb6PE8s4Crfk1uOopi2Z">
+    <i class="fa-solid fa-bullhorn"></i>
+    Saluran WhatsApp
+    </a>
+
+    <!-- TikTok -->
+    <a class="btn"
+    href="https://www.tiktok.com/@rekamc61?_r=1&_t=ZS-96O5vQUt75E">
+    <i class="fa-brands fa-tiktok"></i>
+    TikTok
+    </a>
+
+    <!-- Discord -->
+    <a class="btn"
+    href="https://discord.gg/xxxxx">
+    <i class="fa-brands fa-discord"></i>
+    Discord Server
+    </a>
+
+    <!-- YouTube -->
+    <a class="btn"
+    href="https://youtube.com/@rekamc-301?si=-VmZTRo3TLjwdeyP">
+    <i class="fa-brands fa-youtube"></i>
+    YouTube
+    </a>
+
+  </div>
+
+  <div class="footer">
+    © 2026 IMPOSTRORE
+  </div>
+
+</div>
+
+</body>
+</html>
